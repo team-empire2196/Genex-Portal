@@ -1,0 +1,28 @@
+VERIFICATION REPORT
+===================
+
+[KPI_Report__Nov_26_GP_Inbound.xlsx] AGENT KPI sheet: 130 agents, 63 Qualified & active re-calculated from the slab table.
+  max score per parameter: {'ce': 0.8, 'fcr': 0.2, 'complaint': 0.2, 'adherence': 0.2, 'login': 0.2, 'aht': 0.8, 'empathy': 0.6, 'csat': 0.8, 'break': 0.2} (sum 4.00)
+  check total_score_sum : mismatches = 0
+  check final_score     : mismatches = 0
+  check total_scorable  : mismatches = 0
+  check pct             : mismatches = 0
+  check grade           : mismatches = 0
+  re-score KPI 'ce       ' for all 130 agents: mismatches = 0 []
+  re-score KPI 'fcr      ' for all 130 agents: mismatches = 0 []
+  re-score KPI 'adherence' for all 130 agents: mismatches = 0 []
+  re-score KPI 'login    ' for all 130 agents: mismatches = 0 []
+  re-score KPI 'aht      ' for all 130 agents: mismatches = 0 []
+  re-score KPI 'empathy  ' for all 130 agents: mismatches = 0 []
+  re-score KPI 'csat     ' for all 130 agents: mismatches = 0 []
+  OJT KPI sheet: 76 agents; %=Total/Scorable mismatches = 0; sum of OJT max points 4.0 vs sheet Total Scorable mismatches = 0
+  FINDING: 8 active agents have CSAT = NA; the sheet gives them FULL CSAT marks (Excel text-vs-number comparison). Followed as-is.
+
+Month (from 'Till Date'): {'2026-11': 206} -> using 2026-11
+Agents total 206; sites {'CTG': 206}; EIDs in more than one sheet: 0
+Team leaders: 8 -> CTG:Fahad Hridoy=32, CTG:Md Ariful Hossain=10, CTG:Md Ariful Islam Niloy=27, CTG:Mohammad Imam Hossain=28, CTG:Nusrat Jahan Tamanna=28, CTG:Sanjida Islam Tinny=28, CTG:Sattazit Gosh=27, CTG:Shajjadul Rhythm=26
+Team leader login IDs (Employee ID): 7 found; WITHOUT an ID (cannot log in until added to config/tl_ids.json): ['Md Ariful Hossain']
+Aggregation: mean of agents with data (no raw call counts in the file); Inactive agents excluded; final score = mean of '% Age' of Qualified active agents.
+Independent re-calculation of every TL final %: mismatches = 0
+SHARDS: summary 9.3 KB gz (budget 300), biggest TL shard 4.7 KB (500), biggest agent shard 0.8 KB (150); files 1+8+206; budgets met: True
+NOT IN THESE WORKBOOKS (so not built): quality call lists, date-wise attendance/DKB, lag/overbreak days, CFS/AHT day-wise, escalation tickets, service complaints, salary, punch data.

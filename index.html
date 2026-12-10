@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a1a3c">
+<title>Genex Infosys - Office Performance Portal</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-dark">
+<canvas id="bg"></canvas>
+<div id="glow" class="glow" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="scan"></div><div class="glow-logo"></div></div>
+
+<section id="login" class="screen hidden">
+  <div class="splash" id="splash"></div>
+  <form id="loginForm" class="login-card glass" autocomplete="off">
+    <div class="brand-logo"></div>
+    <h1>Welcome back</h1>
+    <p class="muted">Office Performance Portal</p>
+    <label>Username / Employee ID<input id="lu" required autocapitalize="off" autocomplete="username" placeholder="e.g. genex.name"></label>
+    <label>Password<span class="pw"><input id="lp" type="password" required autocomplete="current-password"><button type="button" id="lshow" class="ghost sm">Show</button></span></label>
+    <div id="lerr" class="err"></div>
+    <button class="btn gold" type="submit">Log in</button>
+    <p class="tiny muted">Screen gate only - not real security.</p>
+  </form>
+</section>
+
+<section id="welcome" class="screen hidden">
+  <div class="w-inner">
+    <div class="w-logo brand-logo"></div>
+    <h2 id="wTitle"></h2><div id="wGreet" class="greet"></div>
+    <div id="wQuote" class="quote"></div>
+    <div class="power"><span id="wPowerLbl">Performance power</span><div class="bar"><i id="wBar"></i></div></div>
+    <div id="wStats" class="w-stats"></div>
+    <div class="row"><button id="wEnter" class="btn gold">Enter</button><button id="wSkip" class="btn ghost">Skip</button></div>
+  </div>
+</section>
+
+<div id="app" class="hidden">
+  <header class="top">
+    <button id="logout" class="btn ghost sm" title="Log out">&#x2190; Logout</button>
+    <div class="brand-logo sm-logo"></div>
+    <select id="monthSel" title="Month"></select>
+    <button id="searchBtn" class="icon" title="Search">&#x1F50D;</button>
+    <button id="themeBtn" class="icon" title="Light / dark">&#x25D0;</button>
+  </header>
+  <div id="searchBox" class="searchbox hidden"><input id="searchIn" placeholder="Agent name / EID / Genex ID / team leader"><div id="searchRes"></div></div>
+  <nav id="crumbs" class="crumbs"></nav>
+  <main id="view"></main>
+  <nav id="bottomNav" class="bottom"></nav>
+</div>
+<div id="toast" class="toast"></div>
+<script src="fx.js"></script>
+<script src="forms.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+ "_note": "SHA-256 hashes only. This is a screen gate, not real security.",
+ "salt": "4f28981431dea7b0",
+ "admins": [
+  "f09d72372a9f0dbdb96e6410783f76e31f36347872f78fa19049b22754afcbf5"
+ ],
+ "tl_common": "ed78956942091675359c15006ffa1e3096a66a06dda10b531bef9ba925862668",
+ "tls": {}
+}

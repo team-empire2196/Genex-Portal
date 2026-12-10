@@ -1,0 +1,94 @@
+{
+ "_note": "The slab table at the top of 'Agent KPI' has no header text, so its cells are addressed here. If next month's layout moves, the re-score check in the verification report will show mismatches and the script stops with a clear message.",
+ "site": "CTG",
+ "sheets": {
+  "agent": [
+   "Agent KPI"
+  ],
+  "ojt": [
+   "OJT KPI"
+  ],
+  "tl": [
+   "TL_ KPI"
+  ],
+  "slab_sheet": "Agent KPI"
+ },
+ "max_score_cells": {
+  "ce": "W2",
+  "fcr": "AA2",
+  "complaint": "AD2",
+  "adherence": "AF2",
+  "login": "AI2",
+  "aht": "AM2",
+  "empathy": "AO2",
+  "csat": "AR2",
+  "break": "AI2"
+ },
+ "slabs": {
+  "ce": {
+   "dir": "low",
+   "mass": "U2:U5",
+   "premium": "V2:V5",
+   "score": "W2:W6"
+  },
+  "fcr": {
+   "dir": "high",
+   "mass": "Y2:Y5",
+   "premium": "Z2:Z5",
+   "score": "AA2:AA6"
+  },
+  "adherence": {
+   "dir": "high",
+   "mass": "AE2:AE5",
+   "premium": "AE2:AE5",
+   "score": "AF2:AF6"
+  },
+  "login": {
+   "dir": "high",
+   "mass": "AH2:AH5",
+   "premium": "AH2:AH5",
+   "score": "AI2:AI6"
+  },
+  "aht": {
+   "dir": "low",
+   "mass": "AL2:AL5",
+   "premium": "AK2:AK5",
+   "score": "AM2:AM6"
+  },
+  "empathy": {
+   "dir": "high",
+   "mass": "AN2:AN5",
+   "premium": "AN2:AN5",
+   "score": "AO2:AO6"
+  },
+  "csat": {
+   "dir": "high",
+   "mass": "AP2:AP5",
+   "premium": "AQ2:AQ5",
+   "score": "AR2:AR6"
+  }
+ },
+ "grade_cells": {
+  "A": "BF1",
+  "B": "BF2",
+  "C": "BF3"
+ },
+ "bonus": {
+  "escalation_min": 0.95,
+  "dkb_up": 0.95,
+  "dkb_down": 0.85,
+  "quiz_up": 0.95,
+  "quiz_down": 0.9
+ },
+ "ojt_max_scores": {
+  "ce": 1,
+  "complaint": 0.4,
+  "empathy": 0.6,
+  "rtc": 0.2,
+  "escalation": 0.2,
+  "adherence": 0.8,
+  "login": 0.4,
+  "aht": 0.4
+ },
+ "_ojt_note": "OJT max points come from the top ladder of the 'OJT KPI' sheet; the escalation value (0.2) is the one that makes the sum equal the sheet's Total Scorable (4). The build verifies this sum."
+}
